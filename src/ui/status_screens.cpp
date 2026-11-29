@@ -38,13 +38,13 @@ float s_spinner_angle_deg = -90.0f;
 SpinnerDot s_spinner_dots[kSpinnerDotCount];
 bool s_connecting_text_drawn = false;
 
-constexpr auto& kGfxTitle = lgfx_fonts::FreeSans18pt7b;
-constexpr auto& kGfxBody = lgfx_fonts::FreeSans12pt7b;
-constexpr auto& kGfxDetail = lgfx_fonts::Font2;
-constexpr auto& kPortalGfxTitle = lgfx_fonts::FreeSansBold18pt7b;
-constexpr auto& kPortalGfxBody = lgfx_fonts::FreeSansBold12pt7b;
-constexpr auto& kPortalGfxEmphasis = lgfx_fonts::FreeSansBold18pt7b;
-constexpr auto& kConnectingGfxDetail = lgfx_fonts::FreeSans9pt7b;
+constexpr auto& kGfxTitle = lgfx_lgfx_fonts::FreeSans18pt7b;
+constexpr auto& kGfxBody = lgfx_lgfx_fonts::FreeSans12pt7b;
+constexpr auto& kGfxDetail = lgfx_lgfx_fonts::Font2;
+constexpr auto& kPortalGfxTitle = lgfx_lgfx_fonts::FreeSansBold18pt7b;
+constexpr auto& kPortalGfxBody = lgfx_lgfx_fonts::FreeSansBold12pt7b;
+constexpr auto& kPortalGfxEmphasis = lgfx_lgfx_fonts::FreeSansBold18pt7b;
+constexpr auto& kConnectingGfxDetail = lgfx_lgfx_fonts::FreeSans9pt7b;
 
 struct TextLine {
   const char* text;
